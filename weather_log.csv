@@ -11000,3 +11000,8 @@ timestamp,city,temperature,weather,description
 2026-12-30 22:15:15,Delhi,9.05,Mist,mist
 2026-12-30 22:15:15,Chennai,25.89,Clouds,scattered clouds
 2026-12-30 22:15:15,Kolkata,18.97,Mist,mist
+2026-12-31 06:57:03,Mumbai,32.99,Smoke,smoke
+2026-12-31 06:57:03,Hyderabad,27.23,Haze,haze
+2026-12-31 06:57:04,Delhi,16.96,Haze,haze
+2026-12-31 06:57:04,Chennai,29.59,Clouds,broken clouds
+2026-12-31 06:57:04,Kolkata,23.97,Haze,haze
