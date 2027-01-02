@@ -11020,3 +11020,8 @@ timestamp,city,temperature,weather,description
 2027-01-01 16:49:47,Delhi,10.35,Mist,mist
 2027-01-01 16:49:47,Chennai,26.4,Mist,mist
 2027-01-01 16:49:47,Kolkata,17.97,Haze,haze
+2027-01-02 06:51:51,Mumbai,32.97,Smoke,smoke
+2027-01-02 06:51:51,Hyderabad,27.23,Haze,haze
+2027-01-02 06:51:51,Delhi,17.96,Haze,haze
+2027-01-02 06:51:51,Chennai,30.08,Haze,haze
+2027-01-02 06:51:51,Kolkata,22.97,Smoke,smoke
